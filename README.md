@@ -10,6 +10,10 @@
 - ☕ I enjoy coding in **Java**
 - 🌐 I work with **React** on the frontend, and **Spring Boot** and **MySQL** on the backend
 
+## 🚀 Projects
+
+<img src="./projects.svg" alt="My projects: Blockchain (Java, JWT, Cryptography); Portfolio Agent, Resume Builder Agent, Spring Boot Agent and RAG Project (Groq API, Spring Boot)" width="100%" />
+
 ## 📊 GitHub Stats
 
 <p align="center">
