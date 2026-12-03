@@ -1,4 +1,6 @@
-Hello Viewers 👋 
+                                                     Hello Viewers 👋 
+                                                     
+
 <img src="./banner.svg" alt="Vetrivel Balakrishnan - Aspiring AI Engineer and Java Full Stack Developer" width="100%" />
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
